@@ -1,0 +1,4 @@
+Evidence_ID,Media_Type,Known_Reference,File_Hash_Checked,Metadata_Notes,Technical_Signal,Alternative_Explanation,Confidence,Reviewer_Conclusion
+E01,image,,,,,,,
+E02,audio,,,,,,,
+E03,video,,,,,,,
