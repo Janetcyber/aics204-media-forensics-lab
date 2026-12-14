@@ -33,8 +33,6 @@ Integrated Ubuntu Server Media Forensics Investigation (Generative AI Threats an
 
 ## AI assistance declaration
 
-I used Claude (Anthropic) to guide me step by step, read my scripts and screen photos, and draft wording that I reviewed. I ran every command myself. Full declaration: `docs/AI_assistance_declaration.md` and section 12 of the report.
+I used Claude (Anthropic) to guide me step by step, read my scripts, and draft wording that I reviewed. I ran every command myself. Full declaration: `docs/AI_assistance_declaration.md` and section 12 of the report.
 
-## Demonstration
 
-A live or recorded demonstration of the checks is available on request.
